@@ -4,11 +4,11 @@
 
 **Project status:** Version 1.0 Beta — an educational, fan-made prototype. Some missions reuse environments and gameplay systems; the campaign has not been fully tested across all devices.
 
-## 🎮 Play
+## Play
 
 Visit **https://newzone16.github.io/book-of-mormon-living-journey/** once GitHub Pages is enabled. The game runs in a modern browser with WebGL support. An internet connection is needed for externally loaded libraries.
 
-## 🗺️ Features
+## Features
 
 - Expanded campaign of 18 story-inspired missions, with mission selection and completion tracking
 - 3D exploration with first- and third-person camera views
@@ -22,7 +22,7 @@ Visit **https://newzone16.github.io/book-of-mormon-living-journey/** once GitHub
 
 **Saving:** Progress is stored locally in the browser on the same device. It does not sync between devices and can be lost if the player clears site data or uses private browsing. New versions of the game may change save compatibility.
 
-## 💻 Built with
+## Built with
 
 - **HTML5:** page and game interface
 - **CSS3:** layout, menus, and responsive styling
@@ -34,7 +34,7 @@ Visit **https://newzone16.github.io/book-of-mormon-living-journey/** once GitHub
 
 This is an independent, AI-assisted game development project, developed iteratively with gameplay fixes and optimization.
 
-## 🚀 Hosting on GitHub Pages
+## Hosting on GitHub Pages
 
 This repository keeps the main game in `index.html`. To publish it:
 
@@ -43,7 +43,7 @@ This repository keeps the main game in `index.html`. To publish it:
 3. Select branch `main`, folder `/ (root)`, then **Save**.
 4. GitHub will publish the game at the URL above when deployment completes.
 
-## 🕹️ Basic controls
+## Basic controls
 
 | Action | PC control |
 | --- | --- |
@@ -57,7 +57,7 @@ This repository keeps the main game in `index.html`. To publish it:
 
 The published Expanded Edition may use slightly different controls; refer to its in-game instructions.
 
-## 📖 Disclaimer
+## Disclaimer
 
 This is an independent, unofficial educational fan project. It is **not affiliated with, sponsored by, or endorsed by The Church of Jesus Christ of Latter-day Saints**. Certain quests and character interactions are creative adaptations rather than exact reproductions of scripture.
 
